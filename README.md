@@ -4,7 +4,7 @@ SOC-focused network traffic analysis project for detecting C2 communication, rec
 
 | Name | Role |
 |---|---|
-|Omar Eid Abdelrhman Abdelhafez|  |
+|Omar Khalid|  |
 | Ziad Hatem Osama Mahmoud|  |
 | Adham Khalid Embaby Ali |  |
 
