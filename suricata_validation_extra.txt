@@ -1,0 +1,9 @@
+== dns: 5 alerts
+      2  [1:9000011:1] PRJ1 C2 DNS query for project IOC domain 
+      1  [1:9000032:1] PRJ1 DNS-TUNNEL very long DNS label (>=50 chars) 
+      1  [1:9000031:1] PRJ1 DNS-TUNNEL query flood (>=50 queries/60s from one host) 
+      1  [1:9000022:1] PRJ1 DNS query to abused-TLD domain (.su/.cyou/.lat/.sbs) 
+== base: 3 alerts
+      2  [1:9000020:1] PRJ1 C2 High-frequency repeated connections to one external host (beacon burst) 
+      1  [1:9000030:1] PRJ1 EXFIL >1 MB uploaded in one TCP flow to external host 
+== http: 0 alerts

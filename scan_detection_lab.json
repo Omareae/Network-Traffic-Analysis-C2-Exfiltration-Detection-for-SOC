@@ -1,0 +1,37 @@
+[
+  {
+    "source_ip": "127.0.0.1",
+    "first_seen": "2026-11-24T11:06:56.852152+00:00",
+    "last_seen": "2026-11-24T11:07:06.708646+00:00",
+    "distinct_ports_in_window": 1082,
+    "window_sec": 10,
+    "total_syn": 1164,
+    "distinct_dst_ports": 1082,
+    "syn_window_1024": 1030,
+    "open_ports_seen": [
+      2121,
+      2222,
+      8080
+    ],
+    "odd_flag_probes": {
+      "ECN-SYN probe (OS fp)": 2,
+      "NULL-flag packet (NULL scan / OS fp)": 8,
+      "SYN|FIN|PSH|URG probe (OS fp)": 8,
+      "FIN|PSH|URG Xmas packet (Xmas scan / OS fp)": 2
+    },
+    "nmap_http_signatures": [
+      "/HNAP1",
+      "/evox/about",
+      "/nmaplowercheck",
+      "/sdk",
+      "Nmap Scripting Engine"
+    ],
+    "classification": [
+      "Port scan (Recon / T1595.001, T1046)",
+      "Nmap default SYN scan fingerprint (SYN, window=1024)",
+      "OS fingerprinting probes (T1082 / T1595)",
+      "Service enumeration (Nmap -sV / NSE HTTP probes)"
+    ],
+    "severity": "HIGH"
+  }
+]

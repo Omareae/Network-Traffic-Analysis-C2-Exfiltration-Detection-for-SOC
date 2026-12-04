@@ -1,0 +1,4 @@
+== suspicious_traffic.pcap
+[OK] No scanning behaviour detected.
+== file_transfer_http.pcapng
+[OK] No scanning behaviour detected.

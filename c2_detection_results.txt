@@ -1,0 +1,23 @@
+Parsed: 325 conn, 236 dns, 111 ssl records
+
+=== [BEACON] burst-aware beaconing candidates ===
+  score  88  10.1.21.58 -> 153.92.1.49:443 ['whitepepper.su']
+      7 conns, median interval 0.703s (CV 0.017), 23:05:56.874-23:06:01.108 UTC, out~970B / in~2235B, same-size 0.86
+      whole-session: 18 conns, CV 1.04
+
+=== [EXFIL] large outbound sessions ===
+  23:06:02.244 10.1.21.58 -> 153.92.1.49:443 ['whitepepper.su']  out=1,419,610B in=2,245B ratio=632.3x
+  23:05:54.198 10.1.21.58 -> 153.92.1.49:443 ['whitepepper.su']  out=387,597B in=2,245B ratio=172.6x
+  23:05:44.442 10.1.21.58 -> 153.92.1.49:443 ['whitepepper.su']  out=253,261B in=2,245B ratio=112.8x
+  cumulative 10.1.21.58 -> 153.92.1.49 ['whitepepper.su']: 2,097,857.0B out over 24 conns
+
+=== [DGA] suspicious domains (score-ranked) ===
+  score  45  communicationfirewall-security.cc        long second-level label (30), abused/cheap TLD .cc  dga_like=False
+  score  30  media.megafilehub4.lat                   abused/cheap TLD .lat  dga_like=False
+  score  30  arch.filemegahab4.sbs                    abused/cheap TLD .sbs  dga_like=False
+  score  30  whooptm.cyou                             abused/cheap TLD .cyou  dga_like=False
+  score  30  whitepepper.su                           abused/cheap TLD .su  dga_like=False
+  score  30  holiday-forever.cc                       abused/cheap TLD .cc  dga_like=False
+
+=== [DNSTUN] tunnelling heuristics ===
+  none (no TXT/NULL, no long labels, no subdomain floods)

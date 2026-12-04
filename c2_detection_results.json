@@ -1,0 +1,139 @@
+{
+  "beacon": [
+    {
+      "type": "BEACON",
+      "src": "10.1.21.58",
+      "dst": "153.92.1.49",
+      "port": "443",
+      "domains": [
+        "whitepepper.su"
+      ],
+      "run_connections": 7,
+      "interval_median_s": 0.703,
+      "interval_cv": 0.017,
+      "run_start_utc": "23:05:56.874",
+      "run_end_utc": "23:06:01.108",
+      "orig_bytes_median": 970.0,
+      "resp_bytes_median": 2235.0,
+      "same_size_ratio": 0.86,
+      "score": 88,
+      "whole_session_conns": 18,
+      "whole_session_interval_cv": 1.04
+    }
+  ],
+  "exfil": [
+    {
+      "type": "EXFIL_SESSION",
+      "src": "10.1.21.58",
+      "dst": "153.92.1.49",
+      "port": "443",
+      "domains": [
+        "whitepepper.su"
+      ],
+      "time_utc": "23:06:02.244",
+      "bytes_out": 1419610,
+      "bytes_in": 2245,
+      "ratio": 632.3,
+      "duration_s": 2.809219
+    },
+    {
+      "type": "EXFIL_SESSION",
+      "src": "10.1.21.58",
+      "dst": "153.92.1.49",
+      "port": "443",
+      "domains": [
+        "whitepepper.su"
+      ],
+      "time_utc": "23:05:54.198",
+      "bytes_out": 387597,
+      "bytes_in": 2245,
+      "ratio": 172.6,
+      "duration_s": 2.155186
+    },
+    {
+      "type": "EXFIL_SESSION",
+      "src": "10.1.21.58",
+      "dst": "153.92.1.49",
+      "port": "443",
+      "domains": [
+        "whitepepper.su"
+      ],
+      "time_utc": "23:05:44.442",
+      "bytes_out": 253261,
+      "bytes_in": 2245,
+      "ratio": 112.8,
+      "duration_s": 1.80964
+    }
+  ],
+  "exfil_cumulative": [
+    {
+      "type": "EXFIL_CUMULATIVE",
+      "src": "10.1.21.58",
+      "dst": "153.92.1.49",
+      "domains": [
+        "whitepepper.su"
+      ],
+      "total_bytes_out": 2097857.0,
+      "total_bytes_in": 76930.0,
+      "connections": 24
+    }
+  ],
+  "domains": [
+    {
+      "type": "SUSPICIOUS_DOMAIN",
+      "domain": "communicationfirewall-security.cc",
+      "score": 45,
+      "reasons": [
+        "long second-level label (30)",
+        "abused/cheap TLD .cc"
+      ],
+      "dga_like": false
+    },
+    {
+      "type": "SUSPICIOUS_DOMAIN",
+      "domain": "media.megafilehub4.lat",
+      "score": 30,
+      "reasons": [
+        "abused/cheap TLD .lat"
+      ],
+      "dga_like": false
+    },
+    {
+      "type": "SUSPICIOUS_DOMAIN",
+      "domain": "arch.filemegahab4.sbs",
+      "score": 30,
+      "reasons": [
+        "abused/cheap TLD .sbs"
+      ],
+      "dga_like": false
+    },
+    {
+      "type": "SUSPICIOUS_DOMAIN",
+      "domain": "whooptm.cyou",
+      "score": 30,
+      "reasons": [
+        "abused/cheap TLD .cyou"
+      ],
+      "dga_like": false
+    },
+    {
+      "type": "SUSPICIOUS_DOMAIN",
+      "domain": "whitepepper.su",
+      "score": 30,
+      "reasons": [
+        "abused/cheap TLD .su"
+      ],
+      "dga_like": false
+    },
+    {
+      "type": "SUSPICIOUS_DOMAIN",
+      "domain": "holiday-forever.cc",
+      "score": 30,
+      "reasons": [
+        "abused/cheap TLD .cc"
+      ],
+      "dga_like": false
+    }
+  ],
+  "dns_tunnel": []
+}

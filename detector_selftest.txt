@@ -1,0 +1,10 @@
+PASS - 60s jittered beacon detected
+PASS - random browsing NOT flagged as beacon
+PASS - 5 MB upload flagged as exfil
+PASS - random-letter domain flagged DGA-like
+PASS - alphanumeric domain flagged DGA-like
+PASS - legit domains NOT flagged
+PASS - TXT query + long label flagged as tunnelling
+PASS - subdomain flood flagged as tunnelling
+
+8/8 checks passed

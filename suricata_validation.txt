@@ -1,0 +1,15 @@
+== lumma: 29 alerts
+     21 [1:9000010:1] PRJ1 C2 TLS SNI to project IOC domain 
+      4 [1:9000012:1] PRJ1 C2 Lumma-style victim registration (/api/set_agent?id=&token=) 
+      2 [1:9000020:1] PRJ1 C2 High-frequency repeated connections to one external host (beacon burst) 
+      1 [1:9000030:1] PRJ1 EXFIL >1 MB uploaded in one TCP flow to external host 
+      1 [1:9000021:1] PRJ1 C2 TLS to abused-TLD domain (.su/.cyou/.lat/.sbs/.cc) 
+== nmaplab: 12 alerts
+      4 [1:9000006:1] PRJ1 RECON Nmap Scripting Engine user-agent 
+      2 [1:9000007:1] PRJ1 RECON Nmap service-version probe (/HNAP1 or /evox/about) 
+      1 [1:9000020:1] PRJ1 C2 High-frequency repeated connections to one external host (beacon burst) 
+      1 [1:9000005:1] PRJ1 RECON Nmap NSE HTTP probe (/nmaplowercheck) 
+      1 [1:9000004:1] PRJ1 RECON Nmap OS fingerprint probe (SYN+FIN+PSH+URG) 
+      1 [1:9000003:1] PRJ1 RECON TCP Xmas scan / Nmap OS probe (FIN+PSH+URG) 
+      1 [1:9000002:1] PRJ1 RECON TCP NULL scan / Nmap OS probe (no flags) 
+      1 [1:9000001:1] PRJ1 RECON Nmap-style SYN scan (many SYNs, window 1024) 
