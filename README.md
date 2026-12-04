@@ -13,7 +13,7 @@ The booklet requires 4 to 6 students, a task division reported to the instructor
 
 | # | Name (as found in the package) | Role / tasks (fill in) | Weeks owned (fill in) |
 |---|---|---|---|
-| 1 | Omar Khalid (also written "Omar Eid Abdelrhman Abdelhafez" in the Week 3 and 4 files; confirm which is correct) | `[TBD]` | `[TBD]` |
+| 1 | Omar Khalid  | `[TBD]` | `[TBD]` |
 | 2 | Mina Wallim | `[TBD]` | `[TBD]` |
 | 3 | Mohamed Halil | `[TBD]` | `[TBD]` |
 | 4 | Mohamed Dahi | `[TBD]` | `[TBD]` |
