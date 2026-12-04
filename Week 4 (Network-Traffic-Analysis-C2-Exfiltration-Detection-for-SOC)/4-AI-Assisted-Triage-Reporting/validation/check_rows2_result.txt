@@ -1,0 +1,117 @@
+
+--- Row 1: three uploads and ratios (expected ratios 632.3 172.6 112.8)
+   1419610 / 2245 = 632.3
+   387597 / 2245 = 172.6
+   253261 / 2245 = 112.8
+
+--- Row 2: media.megafilehub4.lat session (expected: 158274 43022, 1 connection)
+158274	43022
+   connections: 1
+
+--- Row 3: altered domain (expected: real name 1 hit, underscore version 0 hits in the logs)
+   accountcapabilities-pa.googleapis.com in ssl.log: 1
+   account_capabilities in ssl.log: 0  in P1 outputs: 2 (1 per run = 2)
+
+--- Row 4: benign bullets: see Row 15 results of check_rows.sh (Google / Microsoft names). Judgement.
+
+--- Row 5: P1 bullets (expected: 7 bullets in each run, and the text says 8)
+   P1_llama3.2-3b_20261128-145015.md: bullets=7  says-8=1
+   P1_llama3.2-3b_20261128-150812.md: bullets=7  says-8=1
+
+--- Row 6: items the logs have but P1 never mentions (expected: in logs 1 / in P1 0)
+   15185976 in conn.log: 1   in P1 outputs: 0
+   Lumma in fast.log: 30   in P1 outputs: 0
+   POST requests in http.log: 2   in P1 outputs: 0
+
+--- Row 8: evidence fields cited by Q1, Q3, Q5, Q6 exist (expected: all True)
+   {'beacon_candidates': True, 'http_to_suspicious_hosts': True, 'suspicious_domains': True, 'large_outbound_sessions': True}
+
+--- Row 9: Q4 whooptm.cyou: where is it in the evidence? (expected: NOT top_external_by_bytes_in)
+   fields that contain "whooptm.cyou": ['suspicious_domains']
+
+--- Row 10: Q7 media.megafilehub4.lat: expected NOT http_to_suspicious_hosts
+   fields that contain "media.megafilehub4.lat": ['top_external_by_bytes_out', 'suspicious_domains']
+
+--- Row 12: dns_records is only a count (expected: 236)
+   dns_records = 236
+
+--- Row 13: Judgement: read P2 and compare the questions with the evidence.
+
+--- Row 14: IOC support (expected sids 16 10 2 1, set_agent 6)
+   sid 2066542: 16
+   sid 2066541: 10
+   sid 2066850: 2
+   sid 2066851: 1
+   /api/set_agent in http.log: 6
+
+--- Row 16: media.megafilehub4.lat has no Suricata alert (expected 0); evidence reasons:
+   alerts: 0
+   [{'domain': 'media.megafilehub4.lat', 'reasons': ['abused/cheap TLD .lat']}]
+
+--- Row 19: domains missing from the P3 IOC table (expected: in logs yes / in P3 0)
+   arch.filemegahab4.sbs in dns.log: 2   in P3: 0
+   104.21.46.67 in conn.log: 1   in P3: 0
+   table rows with OBSERVED in the Evidence Field column: 26
+
+--- Row 20: connections and bytes to 153.92.1.49 (expected: 24 2097857)
+   24 2097857
+
+--- Row 21: the three uploads add up to (expected 2060468); P4 says 1419610
+   sum = 2060468   '1419610' in P4: 1
+
+--- Row 23: P4 labels and missing topics (expected: OBSERVED many, beacon/Lumma 0)
+   OBSERVED: 3   beacon or Lumma: 0
+
+--- Row 24: alert totals (expected: true positive 50, false positive 5)
+   TP=50 FP=5
+   P5 classifications (expected 8 true / 3 false): true=8 false=3
+
+--- Row 25: P5 reason text 'Not observed in evidence' (the alerts are in fast.log: 2210054, 2225003, 2225018)
+   lines with that phrase in P5: 3
+
+--- Row 26: sid 2066606 destination (expected: 153.92.1.49:80)
+{TCP} 10.1.21.58:54492 -> 153.92.1.49:80
+
+--- Row 27: Microsoft Connection Test (expected: fast.log 1, P5 0)
+   fast.log: 1   P5: 0
+
+--- Row 36: favicon.ico is a URI, not a domain (expected 2 hits)
+   http.log: 2
+
+--- Row 37: uploads above 1,000,000 bytes (expected 1 of 3)
+   1 of 3 (uploads 253261 387597 1419610)
+
+--- Row 38: beacon numbers in the evidence (expected run_connections 7, median 0.703, cv 0.017)
+    7 0.703 0.017
+
+--- Row 40: Judgement: P7 rule 4 names one domain only: 1 mention(s) in P7
+
+--- Row 42: P7 Lumma rule leaves out sids (expected 0 and 0 in P7)
+   2066541 in P7: 0   2066851 in P7: 0
+
+--- Row 43: P7 field names are not real log fields (expected: conn.log 0, P7 more than 0)
+   run_connections in conn.log: 0   in P7: 1
+   real conn.log fields: service duration orig_bytes resp_bytes
+
+--- Row 44: capture window and record counts (expected 325 / 236 / 111, 23:04:03 to 23:14:25 UTC)
+   conn.log records: 325
+   dns.log records: 236
+   ssl.log records: 111
+   first: 2026-01-27 23:04:03   last: 2026-01-27 23:14:25
+
+--- Row 45: P8 names 192.178.220.102 (expected: 1 or more); it is drive.google.com in ssl.log
+   mentions in P8: 1
+
+--- Row 47: no Suricata alert for media or arch domains (expected 0 0)
+   megafilehub4: 0   filemegahab4: 0
+
+--- Row 48: P8 leaves out (expected 0 0 0)
+   Lumma: 0   2.06 MB: 0   15.2 MB: 0
+
+--- Row 49: P8 INFERRED list (the first item is the capture window, an observed fact)
+**INFERRED**
+
+* The activity was detected on January 27, 2026, between 23:04:03 and 23:14:25 UTC.
+* The suspicious activity involved a host communicating with multiple external hosts.
+
+Done. Compare each result with the verdict in AI_Validation_Log.md.
